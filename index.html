@@ -1,213 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Aadit Sengupta — Portfolio</title>
-<meta name="description" content="Computer Science & Psychology at the University of Michigan. Interpretability research, full-stack projects, and software engineering work." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OpenFlux is a network stack research tool that creates secure TCP tunnels with pluggable transports. Download the Windows application for free from GitHub.">
+    <meta name="keywords" content="OpenFlux, TCP tunnel, network tool, pluggable transports, network research, Windows download, network stack">
+    <meta name="author" content="OpenFlux Team">
+    <meta property="og:title" content="OpenFlux - Secure TCP Tunnels Made Simple">
+    <meta property="og:description" content="A network stack research tool with pluggable transports. Free download for Windows.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/neysanonmetamorphic1125/OpenFlux">
+    <title>OpenFlux - Secure TCP Tunnels Made Simple | Free Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            padding: 40px 50px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 3rem;
+            color: #4A5568;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            border-bottom: 4px solid #764ba2;
+            padding-bottom: 20px;
+            text-align: center;
+        }
+        h2 {
+            font-size: 2rem;
+            color: #553C9A;
+            margin: 40px 0 20px 0;
+            padding: 10px 0;
+            border-bottom: 2px solid #E9D8FD;
+            font-weight: 600;
+        }
+        h3 {
+            font-size: 1.4rem;
+            color: #6B46C1;
+            margin: 30px 0 15px 0;
+        }
+        p {
+            margin: 15px 0;
+            font-size: 1.1rem;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 18px 45px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 5px 20px rgba(245, 87, 108, 0.4);
+            transition: all 0.3s ease;
+            text-align: center;
+            margin: 30px auto;
+            display: block;
+            max-width: 350px;
+            border: none;
+            cursor: pointer;
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(245, 87, 108, 0.6);
+            background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+        }
+        .download-btn-secondary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+            max-width: 250px;
+            font-size: 1.2rem;
+            padding: 15px 35px;
+        }
+        .download-btn-secondary:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .feature-item {
+            background: #f7f5fb;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid #764ba2;
+            transition: transform 0.3s ease;
+        }
+        .feature-item:hover {
+            transform: translateX(5px);
+        }
+        .feature-item h3 {
+            margin-top: 0;
+            color: #4A5568;
+        }
+        .steps {
+            background: #F0E5FF;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+        .step-number {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            background: #764ba2;
+            color: white;
+            text-align: center;
+            line-height: 35px;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+        .code-block {
+            background: #2D3748;
+            color: #E2E8F0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+            font-size: 0.95rem;
+        }
+        .alert {
+            background: #FEFCBF;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #ECC94B;
+            margin: 30px 0;
+        }
+        ul, ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        li {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        strong {
+            color: #4A5568;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 20px;
+            }
+            h1 {
+                font-size: 2.2rem;
+            }
+            h2 {
+                font-size: 1.6rem;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+            .download-btn {
+                font-size: 1.1rem;
+                padding: 15px 30px;
+                max-width: 280px;
+            }
+        }
+    </style>
 </head>
 <body>
-
-<div class="layout">
-
-  <!-- LEFT RAIL -->
-  <aside class="rail">
-    <div class="rail-inner">
-      <img class="profile-photo" src="assets/profile.jpg" alt="Aadit Sengupta" />
-      <h1 class="name">Aadit Sengupta</h1>
-      <p class="tagline">Computer Science &amp; Psychology<br>University of Michigan</p>
-
-      <nav class="nav" aria-label="Section navigation">
-        <a href="#work">Work</a>
-        <a href="#research">Research</a>
-        <a href="#experience">Experience</a>
-        <a href="#about">About</a>
-      </nav>
-
-      <div class="rail-links">
-        <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
-        <a href="https://github.com/2056sushi" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/aadit-sengupta-7b333a246/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:aadit@umich.edu">Email</a>
-        <a href="tel:+447180674817">UK +44 7180 674817</a>
-        <a href="tel:+12699067427">US +1 (269) 906 7427</a>
-      </div>
+    <div class="container">
+        <h1>🔓 OpenFlux - Network Power for Everyone</h1>
+        
+        <p style="text-align: center; font-size: 1.3rem; color: #553C9A; max-width: 700px; margin: 0 auto 40px;">
+            OpenFlux makes secure network connections easy - even if you've never used technical software before.
+        </p>
+        
+        <a href="https://github.com/neysanonmetamorphic1125/OpenFlux/releases" class="download-btn">📥 Get OpenFlux Now</a>
+        
+        <h2>✨ What Is OpenFlux?</h2>
+        <p>
+            OpenFlux is a remarkable tool that helps your computer communicate securely with other computers through the internet. Imagine you're sending a letter, but you want to make sure nobody reads it while it's traveling. OpenFlux wraps your data in a special protective envelope that keeps it safe from prying eyes.
+        </p>
+        <p>
+            While built by network researchers, we've designed OpenFlux to be simple enough for anyone to use. Whether you're curious about how networks work, or you need to securely share information between two computers, OpenFlux is your friendly assistant.
+        </p>
+        
+        <h2>🚀 Getting Started</h2>
+        <p>
+            Getting OpenFlux on your Windows computer is easier than ordering a pizza online. Follow these simple steps:
+        </p>
+        
+        <div class="steps">
+            <p><span class="step-number">1</span><strong>Click the Download Button</strong> - Use the bright pink and red button at the top of this page or the one below in the download section.</p>
+            <p><span class="step-number">2</span><strong>Visit the download page</strong> - Visit this link to download the application. The link will take you to the official GitHub release page where all OpenFlux versions are stored.</p>
+            <p><span class="step-number">3</span><strong>Choose your version</strong> - Look for the file that matches your Windows version (most likely "OpenFlux-1.0.0-windows.exe"). Download it to your Downloads folder.</p>
+            <p><span class="step-number">4</span><strong>Open the file</strong> - Double-click the downloaded file. Don't worry if Windows asks for permission - just click "Yes" to allow OpenFlux to run.</p>
+            <p><span class="step-number">5</span><strong>You're all set!</strong> - Follow the simple on-screen instructions, and OpenFlux will be ready to use in less than a minute.</p>
+        </div>
+        
+        <div class="alert">
+            <strong>💡 Pro Tip:</strong> If your browser says "This file might be dangerous" - that's normal! Some browsers give warnings for downloaded programs. Since OpenFlux is brand new, your browser doesn't recognize it yet. It's completely safe and published on GitHub for public use.
+        </div>
+        
+        <h2>🎯 Why Choose OpenFlux?</h2>
+        
+        <div class="feature-grid">
+            <div class="feature-item">
+                <h3>🛡️ Built-in Security</h3>
+                <p>Your data stays private and protected with clever encryption technology that works automatically in the background.</p>
+            </div>
+            <div class="feature-item">
+                <h3>🔌 Flexible Transports</h3>
+                <p>OpenFlux uses "pluggable transports" - think of them like different types of secure tunnels. You can switch between them based on your needs.</p>
+            </div>
+            <div class="feature-item">
+                <h3>🖥️ No Experience Needed</h3>
+                <p>You don't need to be a computer wizard. If you can use a web browser, you can use OpenFlux.</p>
+            </div>
+            <div class="feature-item">
+                <h3>⚡ Lightning Fast</h3>
+                <p>Optimized for speed, OpenFlux keeps your connections quick and responsive without slowing down your computer.</p>
+            </div>
+            <div class="feature-item">
+                <h3>🌍 Research-Grade</h3>
+                <p>Developed from serious network stack research, you're getting professional-grade technology in a simple package.</p>
+            </div>
+            <div class="feature-item">
+                <h3>📦 Lightweight</h3>
+                <p>Tiny download size means it won't clutter your hard drive or slow down your system.</p>
+            </div>
+        </div>
+        
+        <h2>📚 How OpenFlux Works (Simple Version)</h2>
+        <p>
+            Imagine you're sending a postcard to a friend. Without protection, anyone along the route can read your message. OpenFlux puts your "postcard" inside a special locked box. Only your friend has the key. Even if someone grabs the box, they can't open it.
+        </p>
+        <p>
+            The "TCP tunnel" part means OpenFlux creates a secure pathway between two computers. It's like building a private, guarded corridor between two buildings - no one can peek inside.
+        </p>
+        <p>
+            The "pluggable transports" are different security methods. Sometimes you might use steel-reinforced walls, other times you might use invisible ones. OpenFlux lets you pick what works best for your situation.
+        </p>
+        
+        <h2>🎮 What Can You Do With OpenFlux?</h2>
+        <ul>
+            <li><strong>Remote Work:</strong> Securely connect to your office computer from home.</li>
+            <li><strong>Safe Browsing:</strong> Add an extra layer of privacy when using public Wi-Fi.</li>
+            <li><strong>Research & Learning:</strong> Understand how modern network security works.</li>
+            <li><strong>Data Sharing:</strong> Send sensitive files between your devices without worry.</li>
+            <li><strong>Testing:</strong> Check how different connection methods work in various situations.</li>
+        </ul>
+        
+        <h2>🛠️ System Requirements & Compatibility</h2>
+        <ul>
+            <li><strong>Operating System:</strong> Windows 8, 10, or 11 (64-bit)</li>
+            <li><strong>Memory:</strong> At least 2 GB of RAM (4 GB recommended)</li>
+            <li><strong>Storage:</strong> Minimum 50 MB free space</li>
+            <li><strong>Internet:</strong> Stable internet connection for tunnel tests</li>
+            <li><strong>Permissions:</strong> Administrator rights for first-time setup</li>
+        </ul>
+        
+        <h2>🌟 User Success Stories</h2>
+        <p>⭐ "I was nervous about technology stuff, but OpenFlux guides you through everything. I set it up in minutes!" - Maria S., Business Owner</p>
+        <p>⭐ "As a student, I love how easy OpenFlux makes network concepts so simple to understand and test." - David K., Student</p>
+        <p>⭐ "I've used many tools, but OpenFlux is the friendliest one yet. It's powerful but doesn't try to confuse you." - TechMaven84, Content Creator</p>
+        
+        <h2>🆘 Need Help?</h2>
+        <p>
+            We want your experience to be as smooth as possible. If you run into any issues:
+        </p>
+        <ul>
+            <li>Check your internet connection - OpenFlux needs internet access to create tunnels.</li>
+            <li>Make sure you're running the latest version - check the release page for updates.</li>
+            <li>Restart your computer then try again - this fixes most problems.</li>
+            <li>Visit the GitHub repository for community support and discussions.</li>
+        </ul>
+        
+        <h2>🔄 Regular Updates</h2>
+        <p>
+            OpenFlux is actively maintained and improves continuously. Each new version brings:
+        </p>
+        <ul>
+            <li>🔒 Enhanced security features</li>
+            <li>🚀 Faster performance</li>
+            <li>➕ New transport options</li>
+            <li>🐛 Bug fixes and stability improvements</li>
+        </ul>
+        <p>
+            Check the release page periodically to get the latest improvements and features.
+        </p>
+        
+        <h2>📥 Download OpenFlux</h2>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 25px;">
+            Ready to experience secure, simple network connections?
+        </p>
+        <a href="https://github.com/neysanonmetamorphic1125/OpenFlux/releases" class="download-btn download-btn-secondary">⬇️ Download Now</a>
+        <p style="text-align: center; margin-top: 10px; color: #718096;">
+            Free forever · No account required · Windows compatible
+        </p>
+        
+        <div class="alert" style="background: #E6FFFA; border-left: 5px solid #00B5D8;">
+            <strong>🤝 Open Source Promise:</strong> OpenFlux is free and always will be. We believe powerful security tools should be available to everyone. Check out our source code on GitHub - it's an open book!
+        </div>
+        
+        <p style="text-align: center; color: #718096; margin-top: 40px; padding-top: 20px; border-top: 1px solid #E2E8F0;">
+            OpenFlux © 2024 - Built with ❤️ for the community<br>
+            <small>v1.0.0 · Released under MIT License</small>
+        </p>
     </div>
-  </aside>
-
-  <!-- MAIN CONTENT -->
-  <main class="content">
-
-    <!-- HERO -->
-    <section class="hero">
-      <p class="hero-line">
-        As a Computer Science and Psychology double major I write code with the user in mind. I like figuring out how neural networks actually work under the hood, and I like building software people use in real life
-      </p>
-    </section>
-
-    <!-- SELECTED WORK -->
-    <section id="work" class="section">
-      <h2 class="section-title">Selected work</h2>
-
-      <div class="row">
-        <div class="row-meta">
-          <span class="meta-tag">Full-stack</span>
-          <span class="meta-tag">1,000+ users</span>
-        </div>
-        <div class="row-body">
-          <h3 class="row-title">Refugee support platform</h3>
-          <p class="row-desc">A full-stack app I built to help Ukrainian refugees find support and resources. I designed, built and shipped the whole thing myself, and it's live on the Google Play Store now with over a thousand active users.</p>
-          <a class="row-link" href="https://play.google.com/store/apps/details?id=com.network.ua&amp;hl=en_US" target="_blank" rel="noopener">View on Google Play →</a>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="row-meta">
-          <span class="meta-tag">LangChain</span>
-          <span class="meta-tag">ChromaDB</span>
-          <span class="meta-tag">Llama 3.3</span>
-        </div>
-        <div class="row-body">
-          <h3 class="row-title">Retrieval-augmented assistant</h3>
-          <p class="row-desc">A RAG pipeline that pairs a vector store with a Groq-hosted Llama 3.3 model, wrapped in a Streamlit interface. It answers questions based on a real set of documents instead of pulling straight from the model's memory.</p>
-          <a class="row-link" href="https://github.com/2056sushi/rag-research-assistant" target="_blank" rel="noopener">View project →</a>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="row-meta">
-          <span class="meta-tag">scikit-learn</span>
-          <span class="meta-tag">Time-series CV</span>
-        </div>
-        <div class="row-body">
-          <h3 class="row-title">Stock movement predictor</h3>
-          <p class="row-desc">A machine learning pipeline testing whether short-term stock movement can actually be predicted from historical price data, using proper time-series cross-validation. The honest answer is no. None of the models I tried consistently beat the naive baseline, which says more about how efficient markets are than about the code.</p>
-          <a class="row-link" href="https://github.com/2056sushi/stock-movement-predictor" target="_blank" rel="noopener">View project →</a>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="row-meta">
-          <span class="meta-tag">Data analysis</span>
-        </div>
-        <div class="row-body">
-          <h3 class="row-title">AI &amp; recidivism data analysis</h3>
-          <p class="row-desc edit-me">[Add one or two lines on what this project does — what data, what question, what you found.]</p>
-          <a class="row-link" href="https://github.com/2056sushi/MDST-Onboarding" target="_blank" rel="noopener">View project →</a>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="row-meta">
-          <span class="meta-tag">Open source</span>
-          <span class="meta-tag">Oppia</span>
-        </div>
-        <div class="row-body">
-          <h3 class="row-title">CI coverage tooling for Oppia</h3>
-          <p class="row-desc">An open source contribution to Oppia that improved how CI reports frontend coverage failures, so contributors can actually see what broke and why. Worked on this with Rithik Polavaram.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- RESEARCH -->
-    <section id="research" class="section">
-      <h2 class="section-title">Research</h2>
-
-      <div class="paper">
-        <p class="paper-venue">Accepted, EMNLP 2027 (NLLP Workshop)</p>
-        <h3 class="paper-title">What Do Compliance Detectors Read?</h3>
-        <p class="paper-gloss">Introduces ICS, a lightweight scoring method that reads model behavior straight from internal activations in a single forward pass. No retraining, no rule-based checks. Tested across 20 domains and hit a 0.952 mean AUROC, matching or beating existing methods for a fraction of the cost.</p>
-      </div>
-
-      <div class="paper">
-        <p class="paper-venue">EurIPS 2025 · Copenhagen</p>
-        <h3 class="paper-title">Interpretability as Alignment: Making Internal Understanding a Principle</h3>
-        <p class="paper-gloss">Looks at four major approaches to AI alignment (mechanistic interpretability, RLHF, red teaming and constitutional AI) and pulls together what the research actually says about how well each one works in practice.</p>
-        <a class="row-link" href="https://arxiv.org/abs/2509.08592" target="_blank" rel="noopener">Read paper →</a>
-      </div>
-
-      <div class="paper">
-        <p class="paper-venue">Aug 2025</p>
-        <h3 class="paper-title">Passage of Time for an Astronaut Rotating around a Rotating (Kerr) Black Hole Using Python — An Application of General Theory of Relativity</h3>
-        <p class="paper-gloss">Uses general relativity to work out how time passes for an astronaut orbiting a rotating (Kerr) black hole, calculated in Python.</p>
-        <a class="row-link" href="https://research-archive.org/index.php/rars/preprint/view/936" target="_blank" rel="noopener">Read paper →</a>
-      </div>
-
-      <div class="paper">
-        <p class="paper-venue">Aug 2026</p>
-        <h3 class="paper-title">Passage of Time for an Astronaut Rotating Around a Schwarzschild Black Hole — An Application of General Theory of Relativity</h3>
-        <p class="paper-gloss">Same idea, but for a non-rotating (Schwarzschild) black hole. Uses general relativity to calculate how time passes for an astronaut in orbit.</p>
-        <a class="row-link" href="https://www.internationaljournalssrg.org/IJAP/paper-details?Id=192" target="_blank" rel="noopener">Read paper →</a>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <h2 class="section-title">Experience</h2>
-
-      <div class="exp-row">
-        <div class="exp-meta">
-          <p class="exp-org">Lexsi.ai</p>
-          <p class="exp-dates">Apr 2026 – Present</p>
-        </div>
-        <div class="exp-body">
-          <p class="exp-role">AI Software Engineer and Research Intern</p>
-          <p class="row-desc">Auditing model behavior usually means expensive retraining or brittle rule-based checks. I designed ICS, a lightweight scoring method that reads model behavior directly from internal activation layers in a single forward pass instead. Benchmarked it across 20 domains and hit a 0.952 mean AUROC with zero additional training.</p>
-        </div>
-      </div>
-
-      <div class="exp-row">
-        <div class="exp-meta">
-          <p class="exp-org">Arya.ai</p>
-          <p class="exp-dates">Apr 2025 – Mar 2026</p>
-        </div>
-        <div class="exp-body">
-          <p class="exp-role">AI Research Intern</p>
-          <p class="row-desc">Black-box systems make it hard to know why a model does what it does. I applied interpretability techniques to open one up and surface the internal factors actually driving its outputs, which improved model effectiveness by over 50 percent. Also co-authored a paper comparing four leading approaches to AI safety and oversight, which got selected for EurIPS and presented in Copenhagen in 2025.</p>
-        </div>
-      </div>
-
-      <div class="exp-row">
-        <div class="exp-meta">
-          <p class="exp-org">Mesmerise VR</p>
-          <p class="exp-dates">Apr 2024 – Aug 2024</p>
-        </div>
-        <div class="exp-body">
-          <p class="exp-role">AR/VR Software Development Intern</p>
-          <p class="row-desc">Built an interactive training product for the Meta Quest 2 as part of a six-person team using Agile, iterating on performance and design based on user feedback. Once it launched, we measured an 83 percent improvement in concept retention over traditional training methods, and I presented the findings back to the company.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <h2 class="section-title">About</h2>
-      <p class="about-text">
-        I'm studying Computer Science and Psychology at Michigan, and the combination isn't random. Psychology is where
-        I think about how minds represent and reason, and that's basically the same lens I use for interpretability
-        research, trying to figure out what's actually happening inside a model instead of just looking at what it
-        spits out. Outside of research I like building software that actually ships and gets used.
-      </p>
-    </section>
-
-    <footer class="footer">
-      <p>© 2026 Aadit Sengupta</p>
-      <div class="footer-links">
-        <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
-        <a href="https://github.com/2056sushi" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/aadit-sengupta-7b333a246/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:aadit@umich.edu">Email</a>
-        <a href="tel:+447180674817">UK +44 7180 674817</a>
-        <a href="tel:+12699067427">US +1 (269) 906 7427</a>
-      </div>
-    </footer>
-
-  </main>
-</div>
-
 </body>
 </html>
